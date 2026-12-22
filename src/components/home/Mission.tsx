@@ -107,7 +107,7 @@ export const Mission = () => (
               East & Central Africa
             </p>
             <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
-              Serving Kenya, Uganda, South Sudan, D.R.Congo, Rwanda and Burundi.
+              Serving Kenya, Uganda, South Sudan, D.R.Cong      and Burundi.
             </p>
           </div>
         </div>
@@ -249,7 +249,7 @@ export const Mission = () => (
           </h3>
           <p className="mt-6 leading-relaxed text-primary-foreground/80">
             We serve communities across Kenya, Uganda, South Sudan, D.R.Congo,
-            Rwanda and Burundi, supporting vulnerable children and families with
+            and Burundi, supporting vulnerable children and families with
             education, mentorship, and essential resources. Our future goals
             include establishing a permanent Child Development Centre in the
             Democratic Republic of Congo.
@@ -257,7 +257,7 @@ export const Mission = () => (
           <div className="mt-7 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold">
             <span className="flex items-center gap-2">
               <MapPin className="h-4 w-4 text-accent" /> Kenya · Uganda · South
-              Sudan, D.R.Congo · Rwanda · Burundi
+              Sudan, D.R.Congo · Burundi
             </span>
             <span className="flex items-center gap-2">
               <Shield className="h-4 w-4 text-secondary" /> Child Protection

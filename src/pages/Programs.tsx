@@ -45,34 +45,20 @@ const programs = [
     ],
   },
   {
-    icon: Briefcase,
-    title: "Women and Widow Economic Empowerment",
-    tagline: "Building sustainable incomes",
-    description:
-      "Training widows and vulnerable women in entrepreneurship, vocational skills, financial literacy, and small-business development, with appropriate start-up support to help them establish sustainable sources of income.",
-    image: womenImage,
-    features: [
-      "Entrepreneurship training",
-      "Vocational skills",
-      "Financial literacy",
-      "Small-business development",
-      "Start-up support",
-    ],
-  },
-  {
-    icon: HeartHandshake,
-    title: "Support for Survivors of Sexual and Gender-Based Violence",
-    tagline: "Care with dignity and respect",
-    description:
-      "Supporting girls and women affected by sexual and gender-based violence, including those facing unintended pregnancies following sexual violence, by connecting them with appropriate support.",
-    image: survivorsImage,
-    features: [
-      "Psychosocial support",
-      "Health support",
-      "Educational support",
-      "Social and economic support",
-    ],
-  },
+  icon: HeartHandshake,
+  title: "Women’s Empowerment and Survivor Support",
+  tagline: "Empowering women and restoring dignity",
+  description:
+    "Empowering widows and vulnerable women through entrepreneurship, vocational training, and financial literacy, while supporting survivors of sexual and gender-based violence through psychosocial, health, educational, and socio-economic assistance.",
+  image: womenImage,
+  features: [
+    "Entrepreneurship and vocational training",
+    "Financial literacy and business development",
+    "Psychosocial and health support",
+    "Educational assistance",
+    "Social and economic empowerment",
+  ],
+},
   {
     icon: Users,
     title: "Youth Empowerment and Substance Abuse Prevention",
@@ -132,7 +118,7 @@ const programs = [
   },
   {
     icon: HeartPulse,
-    title: "Humanitarian and Basic Support",
+    title: "Employment Support Program",
     tagline: "Help in times of crisis",
     description:
       "Providing appropriate assistance to individuals and families experiencing severe vulnerability or crisis.",
@@ -142,20 +128,6 @@ const programs = [
       "Education",
       "Healthcare",
       "Emergency situations",
-    ],
-  },
-  {
-    icon: Shield,
-    title: "Protection, Inclusion, and Equal Opportunities",
-    tagline: "Dignity and safety for all",
-    description:
-      "Promoting the protection, dignity, safety, inclusion, and equal opportunities of vulnerable children, women, youth, and families.",
-    image: protectionImage,
-    features: [
-      "Protection",
-      "Dignity and safety",
-      "Inclusion",
-      "Equal opportunities",
     ],
   },
   {

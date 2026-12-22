@@ -75,7 +75,7 @@ const goals = [
   {
     icon: MapPin,
     title: "Regional expansion",
-    text: "Grow our work across Kenya, Uganda, South Sudan, D.R.Congo, Rwanda and Burundi, and into DRC, extending support to more vulnerable children.",
+    text: "Grow our work across Kenya, Uganda, South Sudan, D.R.Congo and Burundi, and into DRC, extending support to more vulnerable children.",
   },
   {
     icon: BookOpen,
