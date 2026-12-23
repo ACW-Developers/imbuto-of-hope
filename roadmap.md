@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Add five leadership profiles, uploaded portraits, and accessible story dialogs; verify desktop and mobile
+- [ ] Populate leadership dialogs with exact biographies and confirm the two new titles (awaiting the original biography document)
+
 - [ ] Connect Stripe test checkout for one-time and monthly donations and remove static bank/PayPal details
 - [ ] Optimize website image delivery while preserving original assets and dimensions
 - [ ] Improve About, Programs, Projects, and Contact hero contrast and verify image loading
