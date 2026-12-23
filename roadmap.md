@@ -1,6 +1,7 @@
 # Roadmap
 
 - [x] Add five leadership profiles, uploaded portraits, and accessible story dialogs; verify desktop and mobile
+- [x] Check previous chat records for the original biographies (attachment text is truncated and unavailable in this remix)
 - [ ] Populate leadership dialogs with exact biographies and confirm the two new titles (awaiting the original biography document)
 
 - [ ] Connect Stripe test checkout for one-time and monthly donations and remove static bank/PayPal details
