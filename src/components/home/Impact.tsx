@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { BookOpen, Globe, Heart, Target, Users } from "lucide-react";
 import { motion, useInView } from "framer-motion";
-import impactImage from "@/assets/general/Latest/R18.jpeg";
 
 const stats = [
   {
@@ -54,7 +53,7 @@ export const Impact = () => {
       aria-labelledby="impact-title"
     >
       <img
-        src={impactImage}
+        src="/assets/general/Latest/R18.jpeg"
         alt=""
         className="absolute inset-0 h-full w-full object-cover opacity-25"
         loading="lazy"

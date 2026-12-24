@@ -14,9 +14,6 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import aboutHero from "@/assets/general/Latest/R20.jpeg";
-import missionImage from "@/assets/general/Latest/R9.jpeg";
-import africaService from "@/assets/general/Latest/R36.jpeg";
 
 const coreValues = [
   {
@@ -93,7 +90,7 @@ export const Mission = () => (
         <div className="relative lg:col-span-6">
           <div className="overflow-hidden rounded-md bg-muted shadow-strong">
             <img
-              src={aboutHero}
+              src="/assets/general/Latest/R20.jpeg"
               alt="Children in East Africa receiving education support"
               className="aspect-[4/3] w-full object-cover"
             />
@@ -233,7 +230,7 @@ export const Mission = () => (
       >
         <div className="relative min-h-[20rem]">
           <img
-            src={africaService}
+            src="/assets/general/Latest/R36.jpeg"
             alt="Children gathered in one of our service communities"
             className="absolute inset-0 h-full w-full object-cover"
             loading="lazy"

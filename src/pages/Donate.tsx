@@ -33,7 +33,6 @@ import {
 } from "@/components/ui/select";
 import { PageHero } from "@/components/layout/PageHero";
 import { supabase } from "@/integrations/supabase/client";
-import heroImage from "@/assets/general/Latest/R31.jpeg";
 
 const donationSchema = z.object({
   firstName: z.string().trim().min(2, "Enter at least 2 characters").max(80),
@@ -246,7 +245,7 @@ const Donate = () => {
         eyebrow="Give with confidence"
         title="A gift today can change a child's tomorrow."
         description="Choose a one-time gift or monthly support. Your secure payment is completed on Stripe."
-        image={heroImage}
+        image="/assets/general/Latest/R31.jpeg"
         icon={HandHeart}
         imagePosition="center 35%"
       />

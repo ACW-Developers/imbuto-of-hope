@@ -15,8 +15,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { ScrollProgress } from "@/components/ui/ScrollProgress";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
 
-// Import your actual logo from assets
-import logo from "@/assets/logos/logo4.png";
+// Logo served directly from public assets
 
 export const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -67,7 +66,7 @@ export const Navbar = () => {
                 className="relative"
               >
                 <img
-                  src={logo}
+                  src="/assets/logos/logo4.png"
                   alt="Imbuto of Hope International logo"
                   className="h-11 w-auto max-w-[140px] sm:h-14 sm:max-w-[210px] object-contain transition-all duration-300"
                 />

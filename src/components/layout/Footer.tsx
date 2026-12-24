@@ -10,7 +10,6 @@ import {
   Linkedin,
   ArrowUpRight,
 } from "lucide-react";
-import logo from "@/assets/logos/logo4.png";
 
 const quickLinks = [
   { name: "About", path: "/about" },
@@ -47,7 +46,7 @@ export const Footer = () => {
           <Link to="/" className="flex items-center gap-4">
             <span className="inline-flex rounded-md bg-card px-4 py-3">
               <img
-                src={logo}
+                src="/assets/logos/logo4.png"
                 alt="Imbuto of Hope International logo"
                 className="h-14 w-auto max-w-[380px] object-contain"
               />

@@ -10,12 +10,8 @@ import {
 import { useEffect, useRef, useState } from "react";
 import { TypingAnimation } from "@/components/ui/TypingAnimation";
 
-import bgImage1 from "@/assets/general/Latest/R31.jpeg";
-import bgImage2 from "@/assets/general/Latest/R33.jpeg";
-import bgImage3 from "@/assets/general/Latest/R28.jpeg";
-import bgImage4 from "@/assets/general/Latest/R13.jpeg";
 
-const bgImages = [bgImage1, bgImage2, bgImage3, bgImage4];
+const bgImages = ["/assets/general/Latest/R31.jpeg", "/assets/general/Latest/R33.jpeg", "/assets/general/Latest/R28.jpeg", "/assets/general/Latest/R13.jpeg"];
 const SLIDE_MS = 6500;
 
 const typingPhrases = [

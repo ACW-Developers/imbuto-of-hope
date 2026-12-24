@@ -16,10 +16,6 @@ import {
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { PageHero } from "@/components/layout/PageHero";
-import heroImage from "@/assets/general/Latest/R35.jpeg";
-import educationImage from "@/assets/general/Latest/R31.jpeg";
-import havenImage from "@/assets/general/Latest/R27.jpeg";
-import mentorshipImage from "@/assets/general/Latest/R4.jpeg";
 
 const stories = [
   {
@@ -29,7 +25,7 @@ const stories = [
     year: "2018 — Present",
     description:
       "Our flagship education program provides comprehensive academic support including full scholarships, educational materials, and personalised tutoring to help every child reach their potential.",
-    image: educationImage,
+    image: "/assets/general/Latest/R31.jpeg",
     icon: BookOpen,
     achievements: [
       "Full scholarships covering tuition, books, and supplies",
@@ -45,7 +41,7 @@ const stories = [
     year: "2019 — Present",
     description:
       "Secure facilities and comprehensive protection programs offer trauma counselling, legal advocacy, and holistic care in nurturing environments for children at risk.",
-    image: havenImage,
+    image: "/assets/general/Latest/R27.jpeg",
     icon: Shield,
     achievements: [
       "Secure shelter and care facilities",
@@ -61,7 +57,7 @@ const stories = [
     year: "2020 — Present",
     description:
       "Vulnerable children connect with dedicated mentors who offer guidance, emotional support, and positive role modelling through structured activities and life skills development.",
-    image: mentorshipImage,
+    image: "/assets/general/Latest/R4.jpeg",
     icon: Users,
     achievements: [
       "One-to-one mentorship with trained volunteers",
@@ -104,7 +100,7 @@ const Projects = () => {
         eyebrow="Our impact journey"
         title="Real projects. Lasting pathways to hope."
         description="Explore the work taking root in refugee communities and the next initiatives we are preparing to build."
-        image={heroImage}
+        image="/assets/general/Latest/R35.jpeg"
         icon={Trophy}
         imagePosition="center 35%"
       />

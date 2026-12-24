@@ -17,3 +17,5 @@
 - [x] Add a homepage Team section and publish both phone numbers in Contact and the footer
 - [ ] Correct navigation, links, validation, metadata, and styling inconsistencies
 - [ ] Verify every route on desktop and mobile, including interactive states
+
+- [x] Store all website images in public/assets, select relevant Programs photography, and verify image loading on desktop and phone

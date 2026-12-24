@@ -23,7 +23,7 @@ export const PageHero = ({
       src={image}
       alt=""
       decoding="async"
-      fetchPriority="high"
+      {...{ fetchpriority: "high" }}
       className="absolute inset-0 h-full w-full object-cover opacity-55"
       style={{ objectPosition: imagePosition }}
     />

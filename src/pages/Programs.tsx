@@ -17,17 +17,6 @@ import {
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { PageHero } from "@/components/layout/PageHero";
-import heroImage from "@/assets/general/Latest/R37.jpeg";
-import educationImage from "@/assets/general/Latest/R18.jpeg";
-import womenImage from "@/assets/general/Latest/R38.jpeg";
-import survivorsImage from "@/assets/general/Latest/R12.jpeg";
-import youthImage from "@/assets/general/Latest/R34.jpeg";
-import savingsImage from "@/assets/general/Latest/R41.jpeg";
-import skillsImage from "@/assets/general/Latest/R16.jpeg";
-import basicImage from "@/assets/general/Latest/R25.jpeg";
-import protectionImage from "@/assets/general/Latest/R13.jpeg";
-import partnershipImage from "@/assets/general/Latest/R1.jpeg";
-import skills from "@/assets/general/Latest/R19.jpeg";
 
 const programs = [
   {
@@ -36,7 +25,8 @@ const programs = [
     tagline: "Keeping children in school",
     description:
       "Supporting orphaned and vulnerable children with school fees, uniforms, books, school supplies, and other educational needs so they can remain in school and reach their potential.",
-    image: educationImage,
+    image: "/assets/programs/education-support.webp",
+    imageAlt: "A volunteer handing books to children during a community distribution",
     features: [
       "School fees",
       "Uniforms",
@@ -50,7 +40,8 @@ const programs = [
   tagline: "Empowering women and restoring dignity",
   description:
     "Empowering widows and vulnerable women through entrepreneurship, vocational training, and financial literacy, while supporting survivors of sexual and gender-based violence through psychosocial, health, educational, and socio-economic assistance.",
-  image: womenImage,
+  image: "/assets/programs/women-enterprise.webp",
+  imageAlt: "A woman running a fashion business in Tanzania",
   features: [
     "Entrepreneurship and vocational training",
     "Financial literacy and business development",
@@ -65,7 +56,8 @@ const programs = [
     tagline: "Pathways to a healthier future",
     description:
       "Supporting vulnerable youth, including young people affected by or at risk of substance abuse, with pathways toward recovery, reintegration, employment, and a healthier, more productive future.",
-    image: youthImage,
+    image: "/assets/programs/youth-mentorship.webp",
+    imageAlt: "Young people and volunteers organising educational materials together",
     features: [
       "Prevention education",
       "Mentorship",
@@ -80,7 +72,8 @@ const programs = [
     tagline: "Resilience through mutual support",
     description:
       "Establishing and strengthening community savings groups (Ibimina) to promote saving, financial literacy, mutual support, and economic resilience, while helping vulnerable families connect with available healthcare and health-insurance opportunities.",
-    image: savingsImage,
+    image: "/assets/programs/community-mutual-support.webp",
+    imageAlt: "Community members gathered together for mutual support",
     features: [
       "Savings groups (Ibimina)",
       "Financial literacy",
@@ -94,7 +87,8 @@ const programs = [
     tagline: "Skills that lead to income",
     description:
       "Providing vulnerable youth, women, and families with opportunities that can lead to sustainable income.",
-    image: skillsImage,
+    image: "/assets/programs/sustainable-livelihoods.webp",
+    imageAlt: "Tailors working at sewing machines in Tengeru market, Tanzania",
     features: [
       "Vocational training",
       "Entrepreneurship skills",
@@ -108,7 +102,8 @@ const programs = [
     tagline: "Equipping people for the digital world",
     description:
       "Empowering vulnerable youth, women, and community members with practical digital and creative skills that open doors to employment, entrepreneurship, self-expression, and income-generating opportunities.",
-    image: skills,
+    image: "/assets/programs/digital-skills.webp",
+    imageAlt: "Students learning computer skills in Uganda",
     features: [
       "General computer skills",
       "Photography",
@@ -122,7 +117,8 @@ const programs = [
     tagline: "Help in times of crisis",
     description:
       "Providing appropriate assistance to individuals and families experiencing severe vulnerability or crisis.",
-    image: basicImage,
+    image: "/assets/programs/essential-support.webp",
+    imageAlt: "A volunteer serving food to community members",
     features: [
       "Food and essential needs",
       "Education",
@@ -136,7 +132,8 @@ const programs = [
     tagline: "Working together for lasting change",
     description:
       "Building partnerships to mobilize resources and implement sustainable programs that improve lives in Africa and beyond.",
-    image: partnershipImage,
+    image: "/assets/programs/resource-mobilisation.webp",
+    imageAlt: "Volunteers coordinating the distribution of educational supplies",
     features: [
       "Communities and governments",
       "Foundations and businesses",
@@ -152,7 +149,7 @@ const Programs = () => (
       eyebrow="What we do"
       title="Ten programs. One shared purpose."
       description="Connected programs that empower vulnerable children, women, youth, and families to overcome poverty and build sustainable futures."
-      image={heroImage}
+      image="/assets/programs/community-programmes.webp"
       icon={BookOpen}
     />
 
@@ -161,7 +158,7 @@ const Programs = () => (
         <div className="mx-auto max-w-7xl space-y-20 md:space-y-28">
           {programs.map(
             (
-              { icon: Icon, title, tagline, description, image, features },
+              { icon: Icon, title, tagline, description, image, imageAlt, features },
               index,
             ) => (
               <motion.article
@@ -176,11 +173,19 @@ const Programs = () => (
                   <div className="group overflow-hidden rounded-md bg-muted shadow-medium">
                     <img
                       src={image}
-                      alt={`${title} in action`}
+                      alt={imageAlt}
                       loading="lazy"
+                      decoding="async"
                       className="aspect-[4/3] w-full object-cover img-zoom"
                     />
                   </div>
+                  {[1, 4, 5].includes(index) && (
+                    <p className="mt-2 text-xs leading-5 text-muted-foreground">
+                      Illustrative regional photograph · {index === 1 ? "Thukuk" : index === 4 ? "Fanny Schertzer" : "IICD"} · {" "}
+                      <a href={index === 1 ? "https://commons.wikimedia.org/wiki/File:A_fashion_designer_working_in_her_office_in_Tanzania.jpg" : index === 4 ? "https://commons.wikimedia.org/wiki/File:Tailors_in_Tanzania.jpg" : "https://commons.wikimedia.org/wiki/File:Computers_for_Schools_Uganda_(5348564533).jpg"} target="_blank" rel="noopener noreferrer" className="underline">Source</a> · {" "}
+                      <a href={index === 1 ? "https://creativecommons.org/licenses/by-sa/4.0/" : index === 4 ? "https://creativecommons.org/licenses/by-sa/3.0/" : "https://creativecommons.org/licenses/by/2.0/"} target="_blank" rel="noopener noreferrer" className="underline">{index === 1 ? "CC BY-SA 4.0" : index === 4 ? "CC BY-SA 3.0" : "CC BY 2.0"}</a> · Resized / WebP
+                    </p>
+                  )}
                 </div>
 
                 <div className={index % 2 ? "lg:order-1" : ""}>

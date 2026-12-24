@@ -2,17 +2,12 @@ import { motion } from "framer-motion";
 import { ArrowUpRight, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
-import nkundaFaustin from "@/assets/team/nkunda-faustin.jpeg";
-import TeamMember from "@/assets/team/Team1.jpeg";
-import TeamMember2 from "@/assets/team/Team2.jpeg";
-import eritierPortrait from "@/assets/team/eritier-mugisha.jpg.asset.json";
-import yvesPortrait from "@/assets/team/yves-ndatinda.jpg.asset.json";
 
 const teamMembers = [
   {
     name: "Faustin Nkundabantu",
     role: "Founder",
-    photo: nkundaFaustin,
+    photo: "/assets/team/nkunda-faustin.jpeg",
     summary: "My dream is to plant seeds of hope today that will create lasting opportunities for tomorrow.",
     story: [
       "My name is Faustin Nkundabantu. Founder of imbuto of hope international. Iwas born in vyura, katanga in the Democratic  Republic of Congo (DRC), into a family of eleven children.",
@@ -29,7 +24,7 @@ const teamMembers = [
   {
     name: "Nelly Muhorakeye",
     role: "Secretary General",
-    photo: TeamMember,
+    photo: "/assets/team/Team1.jpeg",
     summary: "I believe that no child should be deprived of an education or the opportunity to build a better future because of circumstances beyond their control.",
     story: [
       "I am originally from the Democratic Republic of Congo but was born in Burundi, where my family lived as urban refugees. I am based in Canada, with an academic background in Public Relations and Communication.",
@@ -40,7 +35,7 @@ const teamMembers = [
   {
     name: "Nathanael Mugenza",
     role: "Treasurer",
-    photo: TeamMember2,
+    photo: "/assets/team/Team2.jpeg",
     summary: "My desire is to be a voice of hope for those who feel forgotten, a helping hand to those in need, and a source of encouragement to those who have lost hope.",
     story: [
       "was born in the Democratic Republic of Congo. Due to civil war and insecurity in my homeland, my family and I were forced to flee to neighbouring Burundi in search of safety. We eventually found refuge in a refugee camp, where life was marked by hardship, uncertainty, and the daily struggle to survive.",
@@ -57,7 +52,7 @@ const teamMembers = [
   {
     name: "Eritier Mugisha",
     role: "",
-    photo: eritierPortrait.url,
+    photo: "/assets/team/eritier-mugisha.jpg",
     summary: "My name is Eritier Mugisha and am 21 years old doing a bachelor’s degree in Software Engineering.",
     story: [
       "My name is Eritier Mugisha and am 21 years old doing a bachelor’s degree in Software Engineering. I grew up in Kyaka II refugee camp, and my experience there has helped me understand the challenges many children face in getting education. This is why I feel passionate about helping children in refugee communities by providing school materials and encouragement to continue with their studies. In the future, I hope to use what I learn in technology to create more opportunities for children to access education. My dream is to help children from the same backgrounds like mine believe in themselves and achieve their goals.",
@@ -68,7 +63,7 @@ const teamMembers = [
   {
     name: "Yves Ndatinda Nzabinesha",
     role: "",
-    photo: yvesPortrait.url,
+    photo: "/assets/team/yves-ndatinda.jpg",
     summary: "Through Imbuto of Hope International, he hopes to plant seeds of hope today that create lasting opportunities for tomorrow.",
     story: [
       "Yves Ndatinda Nzabinesha (Nzobi) of Imbuto of Hope International, an organization dedicated to supporting orphans, widows, vulnerable women, children, and disadvantaged communities.",

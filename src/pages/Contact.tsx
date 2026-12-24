@@ -17,8 +17,6 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { PageHero } from "@/components/layout/PageHero";
-import heroImage from "@/assets/general/Latest/R23.jpeg";
-import communityImage from "@/assets/general/Latest/R30.jpeg";
 
 const contactMethods = [
   {
@@ -105,7 +103,7 @@ const Contact = () => {
         eyebrow="Contact us"
         title="A conversation can be the start of lasting change."
         description="Whether you want to give, volunteer, partner, or learn more, our team is ready to hear from you."
-        image={heroImage}
+        image="/assets/general/Latest/R23.jpeg"
         icon={Send}
       />
 
@@ -195,7 +193,7 @@ const Contact = () => {
             className="lg:border-l lg:border-border lg:pl-12"
           >
             <img
-              src={communityImage}
+              src="/assets/general/Latest/R30.jpeg"
               alt="Imbuto of Hope community members together"
               className="aspect-[5/3] w-full rounded-md object-cover shadow-medium"
             />

@@ -2,7 +2,6 @@ import { ArrowRight, Heart, ShieldCheck } from "lucide-react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import childImage from "@/assets/general/Latest/R17.jpeg";
 
 export const CallToAction = () => (
   <section className="bg-muted/70 py-20 sm:py-24 lg:py-28">
@@ -16,7 +15,7 @@ export const CallToAction = () => (
       >
         <div className="relative min-h-[22rem] overflow-hidden">
           <img
-            src={childImage}
+            src="/assets/general/Latest/R17.jpeg"
             alt="A child reading and learning with hope"
             className="absolute inset-0 h-full w-full object-cover"
             loading="lazy"

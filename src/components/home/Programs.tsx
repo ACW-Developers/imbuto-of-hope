@@ -8,10 +8,6 @@ import {
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import education from "@/assets/general/Latest/R4.jpeg";
-import protection from "@/assets/general/Latest/R27.jpeg";
-import mentorship from "@/assets/general/Latest/R5.jpeg";
-import care from "@/assets/general/Latest/R40.jpeg";
 
 const programs = [
   {
@@ -19,7 +15,7 @@ const programs = [
     title: "Education Support",
     description:
       "School fees, uniforms, books, and supplies that help orphaned and vulnerable children stay in school and reach their potential.",
-    image: education,
+    image: "/assets/general/Latest/R4.jpeg",
     imageAlt: "Children studying together in a classroom",
     tone: "primary",
   },
@@ -28,7 +24,7 @@ const programs = [
     title: "Women & Widow Empowerment",
     description:
       "Entrepreneurship, vocational skills, financial literacy, and start-up support that help women build sustainable incomes.",
-    image: protection,
+    image: "/assets/general/Latest/R27.jpeg",
     imageAlt: "Community members supported together",
     tone: "secondary",
   },
@@ -37,7 +33,7 @@ const programs = [
     title: "Youth Empowerment",
     description:
       "Prevention education, mentorship, life skills, and vocational training that open pathways to a healthier, productive future.",
-    image: mentorship,
+    image: "/assets/general/Latest/R5.jpeg",
     imageAlt: "Young people sharing a meaningful conversation",
     tone: "accent",
   },
@@ -46,7 +42,7 @@ const programs = [
     title: "Savings Groups & Health Access",
     description:
       "Community savings groups (Ibimina) that build financial resilience, while connecting families with healthcare and insurance.",
-    image: care,
+    image: "/assets/general/Latest/R40.jpeg",
     imageAlt: "Families gathered in a supportive community",
     tone: "primary",
   },

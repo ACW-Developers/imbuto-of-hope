@@ -1,5 +1,4 @@
 import { motion } from "framer-motion";
-import logo from "@/assets/logos/Imbuto.png";
 
 const LoadingScreen = () => (
   <motion.div
@@ -12,7 +11,7 @@ const LoadingScreen = () => (
     aria-label="Loading Imbuto of Hope International"
   >
     <div className="px-6 text-center">
-      <img src={logo} alt="" className="mx-auto h-24 w-24 object-contain" />
+      <img src="/assets/logos/Imbuto.png" alt="" className="mx-auto h-24 w-24 object-contain" />
       <h1 className="mt-6 text-2xl font-bold text-foreground md:text-3xl">
         Imbuto of Hope International
       </h1>

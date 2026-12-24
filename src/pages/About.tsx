@@ -10,10 +10,6 @@ import {
   Users,
 } from "lucide-react";
 import { PageHero } from "@/components/layout/PageHero";
-import unityImage from "@/assets/general/Latest/R27.jpeg";
-import schoolImage from "@/assets/general/Latest/R38.jpeg";
-import childrenImage from "@/assets/general/Latest/R39.jpeg";
-import mentoringImage from "@/assets/general/school2.webp";
 
 const values = [
   "Compassion",
@@ -60,7 +56,7 @@ const About = () => (
       eyebrow="Our story"
       title="Planting hope, changing lives."
       description="A humanitarian journey of compassion and practical action across East and Central Africa."
-      image={unityImage}
+      image="/assets/general/Latest/R27.jpeg"
       icon={Heart}
     />
 
@@ -96,12 +92,12 @@ const About = () => (
         </motion.div>
         <motion.div {...reveal} className="grid grid-cols-2 gap-4">
           <img
-            src={schoolImage}
+            src="/assets/general/Latest/R38.jpeg"
             alt="Children learning together"
             className="col-span-2 aspect-[16/9] w-full rounded-md object-cover shadow-medium"
           />
           <img
-            src={childrenImage}
+            src="/assets/general/Latest/R39.jpeg"
             alt="Children supported by the community"
             className="aspect-square w-full rounded-md object-cover shadow-soft"
           />
